@@ -1,0 +1,39 @@
+[
+  {
+    "id": "bad-answer",
+    "type": "mcq",
+    "question": "اختر الإجابة الصحيحة: ناتج ٧ × ٨ يساوي",
+    "options": ["٥٤", "٥٦", "٦٤"],
+    "answer": 4,
+    "explanation": "٧ × ٨ = ٥٦.",
+    "source": { "year": 2024 }
+  },
+  {
+    "id": "duplicate-option",
+    "type": "mcq",
+    "question": "أي العبارات التالية تعبر عن نظرية فيثاغورس؟",
+    "options": ["أ² + ب² = ج²", "أ + ب = ج", "أ² + ب² = ج²"],
+    "answer": 0,
+    "source": { "year": 2024 }
+  },
+  {
+    "id": "no-type",
+    "question": "ما هو ناتج جمع ٣ + ٤؟",
+    "answer": 7
+  },
+  {
+    "id": "too-short",
+    "type": "mcq",
+    "question": "لماذا؟",
+    "options": ["لأن", "لذلك"],
+    "answer": 0
+  },
+  {
+    "id": "bad-metadata",
+    "type": "true_false",
+    "question": "الجذر التربيعي للعدد ٩ يساوي ٣.",
+    "answer": true,
+    "difficulty": "very hard",
+    "source": { "year": 1800 }
+  }
+]

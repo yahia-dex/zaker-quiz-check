@@ -1,0 +1,18 @@
+{
+  "name": "zaker-quiz-check",
+  "version": "1.0.0",
+  "description": "Check an exam question bank from the command line: validate the shape ذاكر stores, read bank health, and build a seeded variant with a remapped answer key. Built on arab-dev-mcp.",
+  "license": "MIT",
+  "author": "Yahia Reda",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "bin": { "quiz-check": "./bin/quiz-check.js" },
+  "files": ["bin", "src", "examples", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "demo": "node bin/quiz-check.js examples/questions.json --stats",
+    "demo:variant": "node bin/quiz-check.js examples/questions.json --variant --seed mock-a --out /tmp/variant-mock-a.json"
+  },
+  "keywords": ["exam", "quiz", "arabic", "egypt", "zaker", "validation", "cli", "arab-dev-mcp"],
+  "dependencies": { "arab-dev-mcp": "github:yahia-dex/arab-dev-mcp" }
+}
